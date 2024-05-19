@@ -16,3 +16,5 @@ pip install -r requirements.txt
 ## Configuration
 
 Assurez-vous que les chemins d'accès à VLC sont correctement configurés dans votre environnement.
+
+[Retour à l'accueil](./Accueil)
