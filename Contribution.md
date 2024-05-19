@@ -1,1 +1,1 @@
-Les contributions sont les bienvenues ! Pour contribuer, suivez les étapes décrites dans le fichier [CONTRIBUTING.md](../.github/CONTRIBUTING.md). Vous pouvez rapporter des bugs, proposer des fonctionnalités, ou soumettre des pull requests.
+Les contributions sont les bienvenues ! Pour contribuer, suivez les étapes décrites dans le fichier [CONTRIBUTING.md](./.github/CONTRIBUTING.md). Vous pouvez rapporter des bugs, proposer des fonctionnalités, ou soumettre des pull requests.
