@@ -13,3 +13,5 @@ Assurez-vous que :
 ## Configuration d'un dispositif HDHomeRun
 
 Pour configurer un dispositif HDHomeRun, accédez aux paramètres de l'application, sélectionnez "Configurer HDHomeRun" et entrez l'adresse IP de votre dispositif HDHomeRun. Suivez les instructions à l'écran pour terminer la configuration.
+
+[Retour à l'accueil](./Accueil)
