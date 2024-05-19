@@ -1,5 +1,3 @@
-# Installation
-
 ## Prérequis
 
 Pour installer l'application, vous devez disposer de :
