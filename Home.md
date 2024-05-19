@@ -1,5 +1,3 @@
-# Home
-
 Bienvenue dans le wiki de **APPIPTV Freebox et HDHomeRun**. Ce wiki vous guidera à travers l'installation, l'utilisation, l'architecture et la contribution à ce projet. Utilisez le sommaire ci-dessous pour naviguer vers les différentes sections de la documentation.
 
 ## Sommaire
