@@ -5,3 +5,9 @@ Les tests unitaires sont situés dans le répertoire `tests/`. Pour exécuter le
 ```bash
 pytest tests/
 ```
+## Linting
+Utilisez flake8 pour vérifier la qualité du code :
+
+```bash
+flake8 src/
+```
