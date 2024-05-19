@@ -87,3 +87,5 @@ Pour plus d'informations sur l'API Freebox, consultez la [documentation officiel
 ### J'ai une question qui n'est pas listée ici. Où puis-je obtenir de l'aide ?
 
 Si vous avez des questions supplémentaires, n'hésitez pas à ouvrir une [issue sur le dépôt GitHub](https://github.com/Bit-Scripts/APPIPTV_Freebox_et_HDHomeRun/issues) ou à contacter les mainteneurs du projet.
+
+[Retour à l'accueil](./Accueil)
